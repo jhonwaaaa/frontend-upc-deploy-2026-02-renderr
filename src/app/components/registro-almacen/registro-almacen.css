@@ -1,0 +1,80 @@
+
+.container {
+  max-width: 1100px;
+  margin: 25px auto;
+  padding: 20px;
+}
+
+.encabezado {
+  background-color: #4053b2 !important;
+  color: white !important;
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 25px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.encabezado mat-icon {
+  color: white;
+}
+
+.formulario {
+  margin-top: 25px;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #e1e5ef;
+}
+
+mat-card-title {
+  font-size: 21px;
+  color: #4053b2;
+  font-weight: bold;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+mat-form-field {
+  width: 100%;
+}
+
+.botones {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  padding-top: 15px;
+}
+
+.btn-registrar {
+  background-color: #4053b2 !important;
+  color: white !important;
+  border-radius: 6px;
+  padding: 12px 30px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.btn-registrar:hover {
+  background-color: #30419a !important;
+}
+
+@media (max-width: 700px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    padding: 10px;
+  }
+
+  .botones {
+    grid-column: 1;
+  }
+}

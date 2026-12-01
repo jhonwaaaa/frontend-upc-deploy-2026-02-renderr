@@ -1,0 +1,59 @@
+
+<app-menu></app-menu>
+
+<div class="container">
+
+  <mat-toolbar class="encabezado">
+    <span>Reporte Gráfico de Almacenes</span>
+  </mat-toolbar>
+
+  <div class="graficos">
+
+    <mat-card class="grafico">
+      <mat-card-header>
+        <mat-card-title>Almacenes por Ubicación</mat-card-title>
+      </mat-card-header>
+
+      <mat-card-content>
+        <canvas
+          baseChart
+          [data]="barUbicacionData"
+          [options]="barOptions"
+          [type]="'bar'">
+        </canvas>
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card class="grafico">
+      <mat-card-header>
+        <mat-card-title>Almacenes por Tipo</mat-card-title>
+      </mat-card-header>
+
+      <mat-card-content>
+        <canvas
+          baseChart
+          [data]="pieTipoData"
+          [options]="pieOptions"
+          [type]="'pie'">
+        </canvas>
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card class="grafico">
+      <mat-card-header>
+        <mat-card-title>Almacenes por Estado</mat-card-title>
+      </mat-card-header>
+
+      <mat-card-content>
+        <canvas
+          baseChart
+          [data]="barEstadoData"
+          [options]="estadoOptions"
+          [type]="'bar'">
+        </canvas>
+      </mat-card-content>
+    </mat-card>
+
+  </div>
+
+</div>

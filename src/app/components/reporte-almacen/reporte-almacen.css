@@ -1,0 +1,44 @@
+
+.container {
+  max-width: 1150px;
+  margin: 25px auto;
+  padding: 20px;
+}
+
+.encabezado {
+  background-color: #4053b2 !important;
+  color: white !important;
+  min-height: 70px;
+  padding: 15px 25px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.graficos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.grafico {
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e1e5ef;
+}
+
+mat-card-title {
+  color: #4053b2;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+mat-card-content {
+  padding-top: 20px;
+}
+
+@media (max-width: 750px) {
+  .graficos {
+    grid-template-columns: 1fr;
+  }
+}
